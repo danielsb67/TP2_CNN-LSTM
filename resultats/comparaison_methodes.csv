@@ -1,0 +1,9 @@
+methode,challenge,bonnes,total,anomalies_trouvees,anomalies,fausses_alertes,rappel,F1
+Groupe au hackathon,challenge1,46,50,2,5,1,0.4,0.5
+Application (auto-encodeur),challenge1,43,50,5,5,7,1,0.588235294117647
+CNN-LSTM 1D (3 graines),challenge1,46,50,3,5,2,0.6,0.6
+CNN-LSTM 2D (3 graines),challenge1,47,50,5,5,3,1,0.769230769230769
+Groupe au hackathon,challenge2,42,44,10,12,0,0.833333333333333,0.909090909090909
+Application (auto-encodeur),challenge2,40,44,12,12,4,1,0.857142857142857
+CNN-LSTM 1D (3 graines),challenge2,43,44,12,12,1,1,0.96
+CNN-LSTM 2D (3 graines),challenge2,43,44,12,12,1,1,0.96
